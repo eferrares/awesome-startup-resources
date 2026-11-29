@@ -296,6 +296,7 @@ Curated list of resources to start and grow your startup.
 
 ## Email Marketing
 
+- [Poptin](https://www.poptin.com/) — Website popups and forms, email campaigns, and automation.
 - [Mailchimp](https://mailchimp.com/) — Most popular email marketing platform
 - [Beehiiv](https://www.beehiiv.com/) — Modern newsletter platform with monetization built-in
 - [ConvertKit (Kit)](https://kit.com/) — Email marketing for creators and indie founders
