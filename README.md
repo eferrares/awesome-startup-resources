@@ -223,6 +223,7 @@ Curated list of resources to start and grow your startup.
 - [Venture Deals by Brad Feld](https://www.amazon.com.br/Venture-Deals-Smarter-Lawyer-Capitalist/dp/1119259754)
 - [Bridge Rounds vs Series Rounds](https://tech.co/news/bridge-rounds-vs-series-rounds-2013-09)
 - [Startup Financing Calculator](https://calculator.ledgy.com)
+- [AngelBacked SAFE Calculator](https://www.angelbacked.co/tools/safe-calculator?ref=awesome-startup-resources) — Free calculator showing how post-money SAFEs, pre-money SAFEs and convertible notes convert at a priced round, and what founders keep; no sign-up
 - [SAFE Documents by Y Combinator](https://www.ycombinator.com/documents/) — Standard SAFE, term sheets and legal templates
 
 # Equity Management
