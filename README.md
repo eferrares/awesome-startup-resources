@@ -311,6 +311,7 @@ Curated list of resources to start and grow your startup.
 - [Microsoft Clarity](https://clarity.microsoft.com/) — Free heatmaps & session recordings
 - [Mixpanel](https://mixpanel.com/) — Event-based product analytics with powerful funnel and retention reports
 - [PostHog](https://posthog.com/) — Open-source product analytics, session recordings and feature flags
+- [LogBrew](https://logbrew.co/) — Error tracking and product analytics in one tool, with funnels, retention, logs, and traces on a generous free tier
 
 ## CRM & Sales
 
