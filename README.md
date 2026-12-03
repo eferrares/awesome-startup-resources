@@ -238,6 +238,7 @@ Curated list of resources to start and grow your startup.
 - [Stripe Atlas](https://stripe.com/atlas) — Incorporate a US company (Delaware) fully online
 - [Clerky](https://www.clerky.com/) — Legal documents for startups: incorporation, SAFEs, offer letters
 - [Doola](https://www.doola.com/) — Incorporation + US bank account for international founders
+- [LLCformation.cc](https://llcformation.cc/non-us-founders) - What a US LLC or C-corp costs a founder outside the US in each state, year one and after, read from each state's own fee pages, with each formation service's total
 - [Cooley GO](https://www.cooleygo.com/) — Free legal documents and resources for startups
 - [Vanta](https://www.vanta.com/) — Automate SOC 2, ISO 27001, HIPAA, and GDPR compliance
 - [Drata](https://drata.com/) — Continuous compliance automation with a public Trust Center to close enterprise deals
