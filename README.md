@@ -320,6 +320,7 @@ Curated list of resources to start and grow your startup.
 - [Zoho CRM](https://www.zoho.com/crm/) — Affordable and deeply customizable CRM
 - [Apollo.io](https://www.apollo.io/) — Outbound prospecting with a database of 275M+ contacts
 - [Clay](https://www.clay.com/) — Data enrichment and AI-powered outbound automation
+- [MimikFlow](https://mimikflow.com/) — AI SDR that finds hot leads from buying signals and post engagement, follows up on LinkedIn, email and WhatsApp, and books meetings
 
 ## Customer Support
 
