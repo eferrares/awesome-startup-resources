@@ -370,6 +370,7 @@ Curated list of resources to start and grow your startup.
 - [Invision](https://www.invisionapp.com/)
 - [Sketch](https://www.sketch.com/)
 - [Pttrns](https://pttrns.com/) — Collection of app designs
+- [Photo Tool Shed](https://phototoolshed.com/) — Free browser tools to resize, compress, crop, and convert images for websites and product pages
 
 ## Tech
 
