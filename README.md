@@ -349,6 +349,7 @@ Curated list of resources to start and grow your startup.
 - [Linear](https://linear.app/) — Issue tracking and product roadmap tool loved by startups
 - [Loom](https://www.loom.com/) — Async video messaging to replace meetings and explain things visually
 - [Coda](https://coda.io/) — Interactive documents that replace spreadsheets and wikis
+- [Device Tool Shed Microphone and Camera Tests](https://devicetoolshed.com/microphone-and-camera-tests/) — Check a webcam and microphone before a remote interview, client call, or product demo.
 
 ## Automation
 
