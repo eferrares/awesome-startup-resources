@@ -57,6 +57,7 @@ Curated list of resources to start and grow your startup.
 - [Paul Graham's essays](http://www.paulgraham.com/articles.html)
 - [Sam Altman's blog](http://blog.samaltman.com/)
 - [SaaSOffers](https://saasoffers.tech) - 478+ verified startup deals and SaaS credits.
+- [StackOnSale](https://stackonsale.com/) - Independent SaaS and AI pricing comparisons and publicly available software offers for small businesses and freelancers.
 
 # Learning Resources
 
