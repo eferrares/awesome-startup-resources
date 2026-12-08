@@ -396,6 +396,7 @@ Curated list of resources to start and grow your startup.
 - [PayPal](https://www.paypal.com/br/home)
 - [Adyen](https://www.adyen.com) — Enterprise-grade global payments
 - [PagarMe](https://pagar.me/) — Payments for the Brazilian market
+- [IMBA Wallet](https://imbawallet.com) — Crypto-funded virtual Visa/Mastercard cards (Apple Pay & Google Pay), 150+ country travel eSIMs, and an open-source Ed25519 API & MCP server for AI agent payments
 
 ## Hosting
 
