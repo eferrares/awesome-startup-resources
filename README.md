@@ -415,6 +415,7 @@ Curated list of resources to start and grow your startup.
 - [Deel](https://www.deel.com/) — Hire and pay global and remote teams compliantly
 - [Remote](https://remote.com/) — Employer of Record for international hiring
 - [Workable](https://www.workable.com/) — Applicant tracking system for recruiting
+- [HRPayPick](https://hrpaypick.com/) — Independent HR, payroll, and global EOR software comparisons for growing teams
 
 ## Market Research
 
