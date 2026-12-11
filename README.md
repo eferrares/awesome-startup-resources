@@ -285,6 +285,7 @@ Curated list of resources to start and grow your startup.
 - [GetAppNiche](https://getappniche.com/) — App Store intelligence for indie iOS founders researching niches, competitors, revenue estimates, keywords, ads, and reviews.
 - [The Free X Growth Course](https://slappost.app/learn/) — Free, no-login course: 5 lessons on growing on X (Twitter) covering hooks, threads, the open-source algorithm, replies, and your profile funnel
 - [WebCoreLab](https://webcorelab.com) — Free AI SEO audit (272 checks) for early-stage startups. GEO/AEO tracking, CRO, WordPress builds.
+- [Mobile Quote Request Checklist](https://recoverrevenue.company/resources/mobile-quote-request-checklist) — Free, no-login checklist to test that a mobile quote form submits, reaches the business inbox, and confirms receipt to the visitor.
 - [IFTTT](https://ifttt.com/) — Custom triggers to automate social media workflows
 - [HubSpot for Startups](https://www.hubspot.com/startups)
 - [Sumo](https://page.sumo.com/gosumo) — Email capture and traffic growth tools
