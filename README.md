@@ -293,6 +293,7 @@ Curated list of resources to start and grow your startup.
 - [Klinky](https://klinky.io) — A/B testing link shortener: split one link between two destinations for controlled rollouts. Free tier available
 - [150 marketing tools](https://blog.rebrandly.com/150-best-marketing-tools/)
 - [Pick an Agency](https://www.pickanagency.com) - Independent directory of 47,000+ ad and marketing agencies, ranked by verified reviews. No paid placements.
+- [QR Code Shed](https://qrcodeshed.com/bulk-qr-code-generator/) — Create print-ready static QR codes for a batch of campaign links from a spreadsheet.
 
 ## Email Marketing
 
