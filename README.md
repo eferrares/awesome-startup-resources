@@ -314,6 +314,7 @@ Curated list of resources to start and grow your startup.
 
 ## CRM & Sales
 
+- [FairValid](https://fairvalid.com) — Verify supplied email lists and find business contacts through dashboard, REST API or hosted MCP; limited free credits.
 - [HubSpot CRM](https://www.hubspot.com/products/crm) — Most widely used free CRM, great for early-stage startups
 - [Pipedrive](https://www.pipedrive.com/) — Sales-focused CRM designed to help close deals faster
 - [Close](https://www.close.com/) — CRM built for inside sales and B2B startups
