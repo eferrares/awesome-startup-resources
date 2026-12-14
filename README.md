@@ -389,6 +389,7 @@ Curated list of resources to start and grow your startup.
 - [Calcrux](https://calcrux.com) — Free startup finance calculators: burn rate & runway, unit economics (LTV/CAC), SaaS metrics (MRR, ARR, NRR), and equity dilution — no sign-up
 - [Acalcia](https://acalcia.com) — Free, no-signup suite of money & tax calculators for freelancers, online sellers, and creators (self-employment & quarterly tax, marketplace/payment fees, rates, pricing & margins, invoicing)
 - [SmartBizCalc](https://smartbizcalc.com) — 347 free calculators for founders: startup costs, break-even analysis, tax estimates (SE tax, S-corp savings, payroll), and contractor pricing
+- [CapExDocket Section 179 calculator](https://capexdocket.pages.dev/section-179-calculator) — Free, no-signup Section 179, bonus depreciation and MACRS calculator for a year of equipment purchases: the dollar limit, phase-out and business-income ceiling, the 40% test, the state column where the state does not follow the federal figures, and the tax each option saves
 
 ## Payments
 
