@@ -350,6 +350,8 @@ Curated list of resources to start and grow your startup.
 - [Loom](https://www.loom.com/) — Async video messaging to replace meetings and explain things visually
 - [Coda](https://coda.io/) — Interactive documents that replace spreadsheets and wikis
 
+- [Switchboard](https://useswitchboard.chat) — Bring every agent you use — like Claude, ChatGPT, GrokBot and Muse — to every messaging app — like Telegram, WhatsApp, iMessage and RCS.
+
 ## Automation
 
 - [Zapier](https://zapier.com/) — Connect apps and automate workflows without code
