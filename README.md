@@ -213,6 +213,7 @@ Curated list of resources to start and grow your startup.
 - [BetaPage](https://betapage.co/)
 - [Product Hunt](http://www.producthunt.com/)
 - [BetaList](https://betalist.com) — Discover and get early access to tomorrow's startup
+- [Findly.tools](https://findly.tools/) — Directory of 6,100+ SaaS and AI tools. Free listing while a small badge stays on your site, or a one-time $29 Premium listing without the badge
 
 # Raising Money
 
