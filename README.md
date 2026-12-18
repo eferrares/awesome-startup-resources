@@ -1,4 +1,4 @@
-# Awesome Startup Resources
+     # Awesome Startup Resources
 
 [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
 
@@ -328,6 +328,7 @@ Curated list of resources to start and grow your startup.
 - [Freshdesk](https://freshdesk.com/) — Affordable Zendesk alternative
 - [Plain](https://www.plain.com/) — Modern B2B SaaS support via Slack and email
 - [Crisp](https://crisp.chat/) — Free live chat for early-stage startups
+- [FeedLog](https://feedlog.ai/) - Open-source AI customer support for SaaS teams, with in-app chat, human handoff, and feature requests captured from support conversations.
 - [Workforce Wave](https://www.workforcewave.com/) — AI voice receptionist that answers inbound calls 24/7, books appointments, and captures leads for small and mid-sized businesses
 
 ## Task & Project Management
