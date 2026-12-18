@@ -196,6 +196,7 @@ Curated list of resources to start and grow your startup.
 - [a16z START](https://a16z.com/start/) — Early-stage program by Andreessen Horowitz
 - [Endeavor](https://endeavor.org/) — Scale-up support network, strong in Brazil and emerging markets
 - [Distrito](https://distrito.me/) — Brazilian innovation hub and accelerator
+- [YCRoaster](https://www.ycroaster.com) — Free tool that reviews a Y Combinator application and gives feedback on the answers
 
 # Online Communities
 
