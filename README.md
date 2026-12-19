@@ -57,6 +57,7 @@ Curated list of resources to start and grow your startup.
 - [Paul Graham's essays](http://www.paulgraham.com/articles.html)
 - [Sam Altman's blog](http://blog.samaltman.com/)
 - [SaaSOffers](https://saasoffers.tech) - 478+ verified startup deals and SaaS credits.
+- [IndiePerks](https://indieperks.dev) - Open-source directory of 74 startup credits, long-term free tiers and SaaS deals for indie developers, checked daily.
 
 # Learning Resources
 
