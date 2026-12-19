@@ -293,6 +293,7 @@ Curated list of resources to start and grow your startup.
 - [Klinky](https://klinky.io) — A/B testing link shortener: split one link between two destinations for controlled rollouts. Free tier available
 - [150 marketing tools](https://blog.rebrandly.com/150-best-marketing-tools/)
 - [Pick an Agency](https://www.pickanagency.com) - Independent directory of 47,000+ ad and marketing agencies, ranked by verified reviews. No paid placements.
+- [ad-math-utils](https://github.com/HMadae/ad-math-utils) — Free open-source (MIT) JavaScript/TypeScript and Python library for e-commerce ad math: break-even ROAS, target CPA, A/B test sample size and cost-cap budget checks
 
 ## Email Marketing
 
