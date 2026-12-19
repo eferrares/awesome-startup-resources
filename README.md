@@ -426,6 +426,7 @@ Curated list of resources to start and grow your startup.
 - [Compass](https://www.compass.co/)
 - [WP Goldmine](https://wpgoldmine.io) — Market research for WordPress: finds abandoned or unsupported plugins that still have large active-install bases, surfacing product gaps you could rebuild and capture.
 - [EnrichAnything](https://www.enrichanything.com/) - Turn public hiring, ecommerce, and GTM signals into usable company lists.
+- [IdeaFast.pro](https://www.ideafast.pro) - Checks the problem behind a startup idea against Reddit: finds what people keep complaining about, scores each problem 0 to 100 and links it to its threads.
 
 ## Research
 
