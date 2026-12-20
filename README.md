@@ -418,6 +418,7 @@ Curated list of resources to start and grow your startup.
 
 ## Market Research
 
+- [Paid Chrome Extensions & US iOS Apps Sample](https://github.com/WooodHead/paid-chrome-extensions-ios-apps-2026) — Free MIT-licensed CSV and JSON with 30 store listings, pricing models, and ratings for competitor research.
 - [GutCheck](https://www.gutcheckit.com/)
 - [Statista](https://www.statista.com/) — Business data platform
 - [Google Trends](https://trends.google.com/trends/)
