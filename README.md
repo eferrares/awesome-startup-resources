@@ -361,6 +361,7 @@ Curated list of resources to start and grow your startup.
 
 - [Figma](https://www.figma.com/) — Collaborative UI/UX design tool, industry standard
 - [Canva](https://www.canva.com/) — Fast graphic design for non-designers
+- [Ace Data Cloud Studio](https://studio.acedata.cloud/) — Create a visual draft from a reference product photo and share the workflow on a branded customer page.
 - [Undesign](https://undesign.learn.uno/) — Collection of free design tools and resources for makers
 - [UX Archive](http://uxarchive.com/) — The iPhone app archive
 - [Mobbin](https://mobbin.design) — Real mobile and web app design inspiration
