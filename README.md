@@ -443,6 +443,7 @@ Curated list of resources to start and grow your startup.
 - [Screaming Frog](https://www.screamingfrog.co.uk/seo-spider/) — Technical SEO site auditor
 - [Ubersuggest](https://neilpatel.com/ubersuggest/) — Accessible keyword research tool
 - [AnswerLens](https://app.sfdj.net/) — Audits B2B SaaS public website evidence for pricing, proof, docs, comparison, trust, schema, and llms.txt gaps
+- [Cytd](https://www.cytd.ai/) - AI search visibility tracking across ChatGPT, Gemini, Perplexity and Copilot, plus a managed service that implements the fixes
 
 ## Naming
 
