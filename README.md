@@ -370,6 +370,7 @@ Curated list of resources to start and grow your startup.
 - [Invision](https://www.invisionapp.com/)
 - [Sketch](https://www.sketch.com/)
 - [Pttrns](https://pttrns.com/) — Collection of app designs
+- [AppScreenshots](https://appscreenshots.net/) — App store screenshot generator for iOS and Android. Device mockups, your own text and images, and one-click export of ready-to-publish App Store and Google Play screenshot sets.
 
 ## Tech
 
