@@ -261,6 +261,7 @@ Curated list of resources to start and grow your startup.
 - [ElevenLabs](https://elevenlabs.io/) — AI voice synthesis for demos, videos and content
 - [Notion AI](https://www.notion.so/product/ai) — AI integrated into Notion for docs and research
 - [LLMGraph](https://llmgraph.ai/) — No-code visual builder for LLM workflows: RAG chatbots and AI agents with one-click deploy to a REST API and embeddable chat widget
+- [ImagineYourBook](https://www.imagineyourbook.com/) - AI book drafting platform (5k to 120k words) for founders creating authority or lead-magnet books, with cover design, manuscript rewrite, and Word/EPUB/Markdown export ($0 7-day trial with card, then $24.99/mo)
 
 ## No-Code / Low-Code
 
