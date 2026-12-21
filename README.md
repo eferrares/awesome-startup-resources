@@ -294,6 +294,8 @@ Curated list of resources to start and grow your startup.
 - [150 marketing tools](https://blog.rebrandly.com/150-best-marketing-tools/)
 - [Pick an Agency](https://www.pickanagency.com) - Independent directory of 47,000+ ad and marketing agencies, ranked by verified reviews. No paid placements.
 
+- [Complaint Radar](https://mytab0r.github.io/complaint-radar/) — Pain themes ranked from 2,155 one- and two-star App Store reviews in 3 app niches (23 apps, 28 themes); free HTML/PDF samples
+
 ## Email Marketing
 
 - [Mailchimp](https://mailchimp.com/) — Most popular email marketing platform
