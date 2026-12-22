@@ -256,6 +256,7 @@ Curated list of resources to start and grow your startup.
 - [Lovable](https://lovable.dev/) — Generate full web apps from a chat prompt, no code required
 - [Bolt.new](https://bolt.new/) — AI-powered MVP builder in minutes, by StackBlitz
 - [v0 by Vercel](https://v0.dev/) — Generate frontend UI components with AI
+- [Uplift Sales](https://upliftsales.com.au/) — Specialist outsourced B2B SDR and outbound lead generation agency helping B2B tech companies build predictable sales pipeline
 - [Midjourney](https://www.midjourney.com/) — AI image generation for design and marketing assets
 - [Gamma](https://gamma.app/) — Create presentations and pitch decks via AI prompts
 - [ElevenLabs](https://elevenlabs.io/) — AI voice synthesis for demos, videos and content
