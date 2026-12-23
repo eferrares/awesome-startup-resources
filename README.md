@@ -356,6 +356,7 @@ Curated list of resources to start and grow your startup.
 - [Make](https://www.make.com/) — More powerful visual automation, great for complex flows
 - [n8n](https://n8n.io/) — Open-source, self-hostable workflow automation
 - [Activepieces](https://www.activepieces.com/) — Open-source Zapier alternative
+- [WAR ROOM](https://getwarroom.vercel.app/) — AI VP and nine AI departments for solo founders, with a CEO approval queue; available now, paid plans from $199/mo
 
 ## Design
 
