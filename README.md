@@ -105,6 +105,7 @@ Curated list of resources to start and grow your startup.
 - [Crunchbase](https://www.crunchbase.com/)
 - [SaaS Pages](https://saaspages.xyz) — A collection of the best landing pages with a focus on copywriting and design
 - [SaaS Frame](https://www.saasframe.io/) — Inspiration for SaaS Marketers & Product Designers
+- [Already Funded Inspo](https://alreadyfunded.com/inspo) — 3,717 real websites recorded in motion, filtered by industry, style and section
 - [Starter Story](https://www.starterstory.com/)
 - [Test your startup idea](https://blog.hubstaff.com/test-your-startup-idea/)
 - [The artist and the innovator](https://blog.leanstack.com/the-artist-and-the-innovator-e6b4888c5869)
