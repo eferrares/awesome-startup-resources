@@ -253,6 +253,7 @@ Curated list of resources to start and grow your startup.
 - [Perplexity](https://www.perplexity.ai/) — AI-powered search, great alternative to Google for research
 - [BizChecker AI](https://bizchecker.ai) — Purpose-built AI for founders: runs startup ideas through 6 adversarial models, returns GO/NO-GO verdict with kill-signal analysis. $39 one-time.
 - [Cursor](https://www.cursor.com/) — AI-powered code editor for technical founders building MVPs fast
+- [Alook](https://alook.ai) — Free open-source ($0/seat) multiplayer team chat & community workspace where founders and engineers can also collaborate with local Claude Code, Codex, and OpenCode agents in shared channels
 - [Lovable](https://lovable.dev/) — Generate full web apps from a chat prompt, no code required
 - [Bolt.new](https://bolt.new/) — AI-powered MVP builder in minutes, by StackBlitz
 - [v0 by Vercel](https://v0.dev/) — Generate frontend UI components with AI
