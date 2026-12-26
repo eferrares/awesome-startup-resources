@@ -393,6 +393,7 @@ Curated list of resources to start and grow your startup.
 ## Payments
 
 - [Stripe](https://stripe.com) — Developer-friendly payment processing, industry standard for SaaS
+- [Stripe Fee Calculator](https://stripe-fee-calculator-six.vercel.app/) — Free, no-signup calculator for what Stripe US fees leave you: domestic/international/conversion card rates and ACH, plus reverse pricing to net an exact amount
 - [PayPal](https://www.paypal.com/br/home)
 - [Adyen](https://www.adyen.com) — Enterprise-grade global payments
 - [PagarMe](https://pagar.me/) — Payments for the Brazilian market
