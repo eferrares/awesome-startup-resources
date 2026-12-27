@@ -110,7 +110,7 @@ Curated list of resources to start and grow your startup.
 - [The artist and the innovator](https://blog.leanstack.com/the-artist-and-the-innovator-e6b4888c5869)
 - [Don't start with an MVP](https://blog.leanstack.com/dont-start-with-an-mvp-aa883de5cd18)
 - [Software Alternatives and Reviews](https://www.saashub.com/)
-- [Product checklist](https://www.productchecklist.co/)
+- [MVP Scope Generator](https://aidevplanner.com/tools/mvp-scope-generator) - Free MoSCoW tool to cut an MVP to v1 scope from budget, deadline and evidence inputs. No signup.
 - [r/SaaS](https://www.reddit.com/r/SaaS)
 
 ## Startup Decks
@@ -388,6 +388,7 @@ Curated list of resources to start and grow your startup.
 - [Fathom](https://www.fathomhq.com/) — Financial reporting and KPI dashboards on top of QuickBooks/Xero
 - [Calcrux](https://calcrux.com) — Free startup finance calculators: burn rate & runway, unit economics (LTV/CAC), SaaS metrics (MRR, ARR, NRR), and equity dilution — no sign-up
 - [Acalcia](https://acalcia.com) — Free, no-signup suite of money & tax calculators for freelancers, online sellers, and creators (self-employment & quarterly tax, marketplace/payment fees, rates, pricing & margins, invoicing)
+- [MVP Scope Generator](https://aidevplanner.com/tools/mvp-scope-generator) — Free MoSCoW tool to cut an MVP to v1 scope from budget, deadline and evidence inputs. No signup.
 - [SmartBizCalc](https://smartbizcalc.com) — 347 free calculators for founders: startup costs, break-even analysis, tax estimates (SE tax, S-corp savings, payroll), and contractor pricing
 
 ## Payments
