@@ -349,6 +349,7 @@ Curated list of resources to start and grow your startup.
 - [Linear](https://linear.app/) — Issue tracking and product roadmap tool loved by startups
 - [Loom](https://www.loom.com/) — Async video messaging to replace meetings and explain things visually
 - [Coda](https://coda.io/) — Interactive documents that replace spreadsheets and wikis
+- [CapRounds](https://caprounds.com/) — Collect feedback on staging websites and track client approvals by revision round
 
 ## Automation
 
