@@ -64,6 +64,7 @@ Curated list of resources to start and grow your startup.
 - [Founder Resources](https://www.founderresources.io/)
 - [Startup Handbook](https://versionone.vc/startup-handbook/)
 - [Reforge](https://www.reforge.com/) — Advanced programs on growth, retention, and product for founders and PMs
+- [Open Business School](https://github.com/AdamAIliu/ai-business-decisions) — 36 free business cases in English and Chinese, with 9 editable spreadsheets for decisions such as pricing, cash shortfalls, renewals and hiring
 
 # Books
 
