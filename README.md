@@ -452,6 +452,7 @@ Curated list of resources to start and grow your startup.
 - [Namechk](https://namechk.com/) — Check name availability across domains and social media
 - [BrandBucket](https://www.brandbucket.com/)
 - [Squadhelp](https://www.squadhelp.com/)
+- [Findadomain.name](https://findadomain.name/) — Name ideas from a description of the business, each checked live for a free domain
 
 ## Domain Names
 
