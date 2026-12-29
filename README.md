@@ -157,6 +157,7 @@ Curated list of resources to start and grow your startup.
 
 - [The Mom Test](https://www.amazon.com.br/Mom-Test-customers-business-everyone-ebook/dp/B01H4G2J1U)
 - [Empathy Map](https://www.solutionsiq.com/resource/blog-post/what-is-an-empathy-map/)
+- [clinko.ai](https://clinko.ai/en/tools/match-brief) — Draft a request for a peer to introduce you to someone who handles the problem you want to research.
 
 # Customer Validation
 
