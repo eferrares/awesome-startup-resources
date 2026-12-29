@@ -242,6 +242,7 @@ Curated list of resources to start and grow your startup.
 - [Vanta](https://www.vanta.com/) — Automate SOC 2, ISO 27001, HIPAA, and GDPR compliance
 - [Drata](https://drata.com/) — Continuous compliance automation with a public Trust Center to close enterprise deals
 - [Secureframe](https://secureframe.com/) — SOC 2 and HIPAA compliance automation for startups
+- [Amazon EU/UK VAT Invoice Auditor](https://amazon-vat.metamirror.club/) — Zero-dependency EU/UK Amazon VAT compliance, OSS €10k vs Pan-EU FBA nexus detector, and France DGFiP 18-column FEC pre-check CLI & browser extension
 
 # Tools
 
