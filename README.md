@@ -393,6 +393,7 @@ Curated list of resources to start and grow your startup.
 ## Payments
 
 - [Stripe](https://stripe.com) — Developer-friendly payment processing, industry standard for SaaS
+- [ChargebackDesk](https://thechargebackdesk.com) — Free Stripe dispute response builder and Visa/Mastercard/Amex/Stripe reason-code library, plus optional pay-only-if-you-win filing
 - [PayPal](https://www.paypal.com/br/home)
 - [Adyen](https://www.adyen.com) — Enterprise-grade global payments
 - [PagarMe](https://pagar.me/) — Payments for the Brazilian market
