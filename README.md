@@ -110,6 +110,7 @@ Curated list of resources to start and grow your startup.
 - [The artist and the innovator](https://blog.leanstack.com/the-artist-and-the-innovator-e6b4888c5869)
 - [Don't start with an MVP](https://blog.leanstack.com/dont-start-with-an-mvp-aa883de5cd18)
 - [Software Alternatives and Reviews](https://www.saashub.com/)
+- [Altworthy](https://altworthy.com) — Find alternatives to Big Tech apps and compare ownership, pricing and licensing using dated sources.
 - [Product checklist](https://www.productchecklist.co/)
 - [r/SaaS](https://www.reddit.com/r/SaaS)
 
