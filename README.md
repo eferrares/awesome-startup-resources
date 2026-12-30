@@ -261,6 +261,7 @@ Curated list of resources to start and grow your startup.
 - [ElevenLabs](https://elevenlabs.io/) — AI voice synthesis for demos, videos and content
 - [Notion AI](https://www.notion.so/product/ai) — AI integrated into Notion for docs and research
 - [LLMGraph](https://llmgraph.ai/) — No-code visual builder for LLM workflows: RAG chatbots and AI agents with one-click deploy to a REST API and embeddable chat widget
+- [WareRushAI](https://warerushai.com/) — All-in-one European multichannel commerce OS with AI Photo Studio, 18-language catalog translation, dynamic Buy-Box repricing, and Official OAuth 2.1 MCP server
 
 ## No-Code / Low-Code
 
