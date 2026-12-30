@@ -356,6 +356,7 @@ Curated list of resources to start and grow your startup.
 - [Make](https://www.make.com/) — More powerful visual automation, great for complex flows
 - [n8n](https://n8n.io/) — Open-source, self-hostable workflow automation
 - [Activepieces](https://www.activepieces.com/) — Open-source Zapier alternative
+- [Automatio](https://automatio.ai/) — AI agent that does browser, research and coding jobs described in plain words
 
 ## Design
 
