@@ -213,6 +213,7 @@ Curated list of resources to start and grow your startup.
 - [BetaPage](https://betapage.co/)
 - [Product Hunt](http://www.producthunt.com/)
 - [BetaList](https://betalist.com) — Discover and get early access to tomorrow's startup
+- [StartupPerks](https://startupperks.co) - Free directory of 2,800+ verified startup software credits, banking, payroll, and cloud perks (plus free startup program listings)
 
 # Raising Money
 
