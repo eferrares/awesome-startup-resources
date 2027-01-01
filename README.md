@@ -329,6 +329,7 @@ Curated list of resources to start and grow your startup.
 - [Plain](https://www.plain.com/) — Modern B2B SaaS support via Slack and email
 - [Crisp](https://crisp.chat/) — Free live chat for early-stage startups
 - [Workforce Wave](https://www.workforcewave.com/) — AI voice receptionist that answers inbound calls 24/7, books appointments, and captures leads for small and mid-sized businesses
+- [ChatPine](https://chatpine.com/) — Answer questions from startup documentation and route conversations to a teammate.
 
 ## Task & Project Management
 
@@ -431,6 +432,7 @@ Curated list of resources to start and grow your startup.
 
 - [Survey Monkey](https://pt.surveymonkey.com/)
 - [Typeform](https://www.typeform.com/) — Beautiful survey and form builder with high completion rates
+- [FormPine](https://formpine.com/) — Turn interview questions into a shareable survey and export responses to CSV.
 - [Maze](https://maze.co/) — User research and usability testing platform
 
 ## SEO & Growth
