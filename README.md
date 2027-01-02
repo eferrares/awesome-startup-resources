@@ -278,6 +278,7 @@ Curated list of resources to start and grow your startup.
 ## Marketing
 
 - [Really Good Emails](https://reallygoodemails.com/) — Curated list of great marketing emails
+- [WhiteLabelSaaS](https://whitelabelsaas.io) — Curated directory of 90+ white-label SaaS platforms for agencies with wholesale pricing and a free reseller margin calculator
 - [Good Email Copy](https://www.goodemailcopy.com/) — Email copy from great companies
 - [Buffer](https://buffer.com) — Social media analytics and scheduling
 - [BuzzSumo](https://buzzsumo.com) — Find most shared content and key influencers
