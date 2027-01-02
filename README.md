@@ -389,6 +389,7 @@ Curated list of resources to start and grow your startup.
 - [Calcrux](https://calcrux.com) — Free startup finance calculators: burn rate & runway, unit economics (LTV/CAC), SaaS metrics (MRR, ARR, NRR), and equity dilution — no sign-up
 - [Acalcia](https://acalcia.com) — Free, no-signup suite of money & tax calculators for freelancers, online sellers, and creators (self-employment & quarterly tax, marketplace/payment fees, rates, pricing & margins, invoicing)
 - [SmartBizCalc](https://smartbizcalc.com) — 347 free calculators for founders: startup costs, break-even analysis, tax estimates (SE tax, S-corp savings, payroll), and contractor pricing
+- [ShinkokuSnap JP Tax & Deduction Calculator](https://moretea-lab.tech/tools/jp-kakutei-shinkoku-deduction-calculator/) — Free, no-signup browser calculator for Japan sole proprietors and freelancers (FY2026 blue-return 650K deduction, basic deduction, invoice 20% special rule, and consumption tax estimates; bilingual JP/EN)
 
 ## Payments
 
